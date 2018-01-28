@@ -10,7 +10,7 @@ Let's have a look how to use the derivative's Lua API:
 
 We want to model the function `f(x) = 2x^3 + 3`
 
-```
+```lua
 local A = CGraph.double(2)
 local B = CGraph.pow(CGraph.variable('x'), CGraph.double(3) )
 
@@ -31,12 +31,13 @@ dddgraph:plot()
 Here what we get:
 
 - `f(x)`:
-![https://imgur.com/a/65NxK](https://imgur.com/a/65NxK)
+![https://i.imgur.com/h6n9xPq.png](https://i.imgur.com/h6n9xPq.png)
 - `f'(x)`:
-![https://imgur.com/Fng3OLY](https://imgur.com/Fng3OLY)
+![https://i.imgur.com/Fng3OLY.png](https://i.imgur.com/Fng3OLY.png)
 - `f''(x)`:
-![https://imgur.com/vORHBIk](https://imgur.com/vORHBIk)
+![https://i.imgur.com/vORHBIk.png](https://i.imgur.com/vORHBIk.png)
 - `f'''(x)`:
-![https://imgur.com/H4QoywV](https://imgur.com/H4QoywV)
+![https://i.imgur.com/H4QoywV.png](https://i.imgur.com/H4QoywV.png)
+
 
 I did not dare test `f^(4) (x)` yet...
