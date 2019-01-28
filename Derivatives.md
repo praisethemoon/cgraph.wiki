@@ -1,3 +1,5 @@
+## Update: This feature is now deprecated.
+
 CGraph allows you to compute a graph's derivatives with respect to a single variable.
 
 Currently, the graph's derivative is implemented only from the C API. There is no Lua API to handle derivatives yet. **Update: Just kidding there is one!**
